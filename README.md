@@ -16,6 +16,16 @@ The keyboard:
 |---|---|---|---|---|---|
 | <img src="docs/screenshots/keyboard-english.png" width="130" alt="English keyboard under the terminal"> | <img src="docs/screenshots/keyboard-swipe.png" width="130" alt="Swiped word with suggestions above the keys"> | <img src="docs/screenshots/keyboard-corners.png" width="130" alt="Corners layout with symbols in each key's corners"> | <img src="docs/screenshots/keyboard-emoji.png" width="130" alt="Emoji grid with category tabs"> | <img src="docs/screenshots/keyboard-voice.png" width="130" alt="Voice typing, listening"> | <img src="docs/screenshots/keyboard-layouts.png" width="130" alt="Layout menu: English, Terminal, Corners, Emoji"> |
 
+In motion:
+
+| Swipe typing | Corners | Emoji | Voice typing |
+|---|---|---|---|
+| <img src="docs/screenshots/keyboard-swipe.gif" width="200" alt="Swiping hello world"> | <img src="docs/screenshots/keyboard-corners.gif" width="200" alt="Switching to Corners and flicking keys to type echo 1+2"> | <img src="docs/screenshots/keyboard-emoji.gif" width="200" alt="Typing emoji and switching categories"> | <img src="docs/screenshots/keyboard-voice.gif" width="200" alt="Dictating: listening, then transcribing"> |
+
+| Terminal layout | Long press | Task switcher | Switching apps |
+|---|---|---|---|
+| <img src="docs/screenshots/keyboard-terminal-layout.gif" width="200" alt="Switching to the Terminal layout with Esc, Tab, Ctrl and arrow keys"> | <img src="docs/screenshots/long-press-ring.gif" width="200" alt="Long-pressing a link opens its context menu"> | <img src="docs/screenshots/task-switcher-live.gif" width="160" alt="Task switcher with a live video preview"> | <img src="docs/screenshots/task-switcher-zoom.gif" width="160" alt="A task switcher card zooming out into its app"> |
+
 ## Try it
 
 Download the ISO from the [latest release](https://github.com/idumych/RenkuMobile/releases/latest)
