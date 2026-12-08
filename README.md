@@ -10,6 +10,12 @@ Page with screenshots: https://idumych.github.io/RenkuMobile/
 |---|---|---|---|---|
 | <img src="docs/screenshots/home.png" width="160" alt="Home screen"> | <img src="docs/screenshots/app-drawer.png" width="160" alt="App drawer"> | <img src="docs/screenshots/action-drawer.png" width="160" alt="Action drawer"> | <img src="docs/screenshots/terminal-keyboard.png" width="160" alt="Terminal with the on-screen keyboard"> | <img src="docs/screenshots/task-switcher.png" width="160" alt="Task switcher"> |
 
+The keyboard:
+
+| English | Swipe typing | Corners | Emoji | Voice typing | Layouts |
+|---|---|---|---|---|---|
+| <img src="docs/screenshots/keyboard-english.png" width="130" alt="English keyboard under the terminal"> | <img src="docs/screenshots/keyboard-swipe.png" width="130" alt="Swiped word with suggestions above the keys"> | <img src="docs/screenshots/keyboard-corners.png" width="130" alt="Corners layout with symbols in each key's corners"> | <img src="docs/screenshots/keyboard-emoji.png" width="130" alt="Emoji grid with category tabs"> | <img src="docs/screenshots/keyboard-voice.png" width="130" alt="Voice typing, listening"> | <img src="docs/screenshots/keyboard-layouts.png" width="130" alt="Layout menu: English, Terminal, Corners, Emoji"> |
+
 ## Try it
 
 Download the ISO from the [latest release](https://github.com/idumych/RenkuMobile/releases/latest)
