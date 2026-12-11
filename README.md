@@ -1,5 +1,7 @@
 # Renku Mobile
 
+![Renku Mobile: Renku, in your pocket. Phone screenshots of its quick settings, app drawer, home screen, swipe typing on the on-screen keyboard, and the task switcher](docs/hero.png)
+
 A respin of [Renku OS](https://github.com/RenkuOS/Source) with a phone UI after
 Plasma Mobile. The first target is x86_64 in QEMU at the original PinePhone's
 720×1440; the PinePhone (arm64) port comes later.

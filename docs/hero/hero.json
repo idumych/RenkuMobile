@@ -1,0 +1,73 @@
+{
+  "name": "Renku Mobile",
+  "title": [
+    "Renku,",
+    "in your pocket."
+  ],
+  "subtitle": [
+    "A Plasma Mobile-style phone UI for Renku OS,",
+    "at the PinePhone's 720×1440."
+  ],
+  "chips": [
+    [
+      "QEMU",
+      "x86_64"
+    ],
+    [
+      "PinePhone",
+      "720×1440"
+    ],
+    [
+      "Touch",
+      "+ keyboard"
+    ],
+    [
+      "Test builds",
+      "0.2.0"
+    ]
+  ],
+  "footer": "drawers  ·  task switcher  ·  swipe typing",
+  "style": "beos",
+  "cards": [
+    {
+      "path": "../screenshots/action-drawer.png",
+      "caption": "Settings",
+      "x": 588,
+      "y": 118,
+      "width": 132,
+      "angle": -7
+    },
+    {
+      "path": "../screenshots/app-drawer.png",
+      "caption": "Apps",
+      "x": 708,
+      "y": 70,
+      "width": 140,
+      "angle": -3
+    },
+    {
+      "path": "../screenshots/keyboard-swipe.png",
+      "caption": "Swipe",
+      "x": 1004,
+      "y": 70,
+      "width": 140,
+      "angle": 3
+    },
+    {
+      "path": "../screenshots/task-switcher.png",
+      "caption": "Switcher",
+      "x": 1128,
+      "y": 118,
+      "width": 132,
+      "angle": 7
+    },
+    {
+      "path": "../screenshots/home.png",
+      "caption": "Home",
+      "x": 842,
+      "y": 40,
+      "width": 152,
+      "angle": 0
+    }
+  ]
+}
