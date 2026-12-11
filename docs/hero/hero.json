@@ -46,20 +46,20 @@
       "angle": -3
     },
     {
-      "path": "../screenshots/keyboard-swipe.png",
-      "caption": "Swipe",
-      "x": 1004,
-      "y": 70,
-      "width": 140,
-      "angle": 3
-    },
-    {
       "path": "../screenshots/task-switcher.png",
       "caption": "Switcher",
-      "x": 1128,
-      "y": 118,
-      "width": 132,
+      "x": 1166,
+      "y": 128,
+      "width": 124,
       "angle": 7
+    },
+    {
+      "path": "keyboard-swipe-trail.png",
+      "caption": "Swipe",
+      "x": 996,
+      "y": 58,
+      "width": 156,
+      "angle": 3
     },
     {
       "path": "../screenshots/home.png",
